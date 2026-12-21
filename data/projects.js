@@ -1,0 +1,17 @@
+export const projects = [
+  { slug: "mini-soc", kicker: "Security monitoring", name: "Intelligent Mini-SOC", repo: "mini-soc-with-ai",
+    text: "A simulated security operations center that centralizes logs, analyzes alerts with AI and supports automated response.",
+    objective: "Build a small SOC environment that collects logs, raises alerts on suspicious activity and helps triage them.",
+    approach: ["Centralize logs in Wazuh", "Analyze alerts with an AI component", "Support an automated response step"],
+    result: "", tools: ["Wazuh", "AI", "MITRE ATT&CK"] },
+  { slug: "network-assessment", kicker: "Network assessment", name: "Network Discovery & Vulnerability Assessment", repo: "Network-discovery-and-vulnerability-scanning",
+    text: "Lab assessment of Metasploitable 2: enumeration, risk rating, manual checks and recommendations.",
+    objective: "Assess a deliberately vulnerable host, rate the risk of each finding and write remediation advice.",
+    approach: ["Discover hosts and open services", "Rate findings with CVSS 3.1", "Confirm scanner results manually", "Write recommendations"],
+    result: "", tools: ["Nmap", "OpenVAS", "CVSS 3.1", "Kali Linux"] },
+  { slug: "filewatch", kicker: "Python tooling", name: "FileWatch", repo: "Hashing-Files-in-Python",
+    text: "A file integrity monitor that compares SHA-256 hashes to spot changed files.",
+    objective: "Detect changes to files by comparing their content against a stored baseline.",
+    approach: ["Hash baseline files with SHA-256", "Re-scan and compare", "Flag changed files"],
+    result: "", tools: ["Python", "SHA-256"] },
+];
